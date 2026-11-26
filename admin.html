@@ -370,6 +370,12 @@
                 estadoEl.className = 'estado-msg error';
                 estadoEl.innerText = '❌ Error de conexión al guardar.';
             }
+
+            if (json.ok) {
+                localStorage.removeItem('profediego_bootstrap_v1');
+                estadoEl.className = 'estado-msg ok';
+                estadoEl.innerText = '✅ Cambios guardados correctamente en Google Sheets.';
+            }
         }
     </script>
 </body>
